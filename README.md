@@ -14,6 +14,7 @@ Building **VLM**, **VLA**, and **Vision Agentic Systems** — turning multimodal
 
 **Vision Agentic Systems & VLMs**
 - [VisionOps](https://github.com/tsyncIO/VisionOps) — Local-first agentic multimodal visual analytics and reasoning platform (`Next.js → FastAPI → LangGraph → vLLM / Qwen2.5-VL`).
+- [benchlens-mcp](https://github.com/tsyncIO/benchlens-mcp) — Local-first FastMCP server, regression detection engine, log triage FastAPI backend, SQLite HITL feedback store, and review dashboard built spec-first with `uv`.
 - [omnisearch-agent](https://github.com/tsyncIO/omnisearch-agent) — Autonomous multi-turn visual discovery and live web intelligence agent powered by Mini-o3 & Qwen2.5-VL, targeting 16GB VRAM (RTX A4000) with Gradio.
 - [kontextloop](https://github.com/tsyncIO/kontextloop) — Offline AI-native terminal runtime (`kloop`) pairing local LLMs via Ollama with a Rich TUI for contextual German dialogue learning.
 - [EduRAG-Tutor](https://github.com/tsyncIO/EduRAG-Tutor) — Curriculum-grounded math RAG chatbot built with FastAPI, LangChain, ChromaDB, and LiteLLM.
