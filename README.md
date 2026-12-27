@@ -1,6 +1,10 @@
-## Tanvir Kabir Shaon (`tsyncIO`)
+<p align="center">
+  <a href="https://tsyncio.github.io/">
+    <img src="./assets/header.svg" alt="Tanvir Kabir Shaon — AI-Native Software Dev & AI Engineer (VLM, VLA & Vision Agentic Systems)" width="100%" />
+  </a>
+</p>
 
-AI-Native Software Developer & AI Engineer building **VLM**, **VLA**, and **Vision Agentic Systems** — turning multimodal perception and reasoning models into reliable, local-first software.
+Building **VLM**, **VLA**, and **Vision Agentic Systems** — turning multimodal perception and reasoning models into reliable, local-first software.
 
 - **Portfolio:** [tsyncio.github.io](https://tsyncio.github.io/)
 - **Location:** Wuppertal, Germany · M.Sc. CSiS (University of Wuppertal)

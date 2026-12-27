@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" fill="none">
+  <defs>
+    <pattern id="minorGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#18181b" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <pattern id="majorGrid" width="100" height="100" patternUnits="userSpaceOnUse">
+      <rect width="100" height="100" fill="url(#minorGrid)"/>
+      <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#18181b" stroke-opacity="0.11" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Offset hard shadow -->
+  <rect x="10" y="10" width="860" height="200" rx="12" fill="#18181b"/>
+
+  <!-- Main paper card -->
+  <rect x="4" y="4" width="860" height="200" rx="12" fill="#faf9f6" stroke="#18181b" stroke-width="2"/>
+  <rect x="5" y="5" width="858" height="198" rx="11" fill="url(#majorGrid)"/>
+
+  <!-- Status pill -->
+  <rect x="38" y="34" width="276" height="28" rx="14" fill="#ffffff" stroke="#18181b" stroke-width="1.5"/>
+  <circle cx="55" cy="48" r="4.5" fill="#2563eb"/>
+  <text x="68" y="52" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#18181b">AI-Native Software Dev · AI Engineer</text>
+
+  <!-- Highlighter underline behind focus keywords -->
+  <rect x="38" y="138" width="46" height="10" fill="#fef08a"/>
+  <rect x="98" y="138" width="40" height="10" fill="#fef08a"/>
+  <rect x="180" y="138" width="206" height="10" fill="#fef08a"/>
+
+  <!-- Name -->
+  <text x="38" y="112" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700" letter-spacing="-0.8" fill="#18181b">Tanvir Kabir Shaon</text>
+
+  <!-- Focus line -->
+  <text x="38" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="17" font-weight="600" fill="#18181b">VLM, VLA &amp; Vision Agentic Systems</text>
+
+  <!-- Meta line -->
+  <text x="38" y="176" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#52525b">@tsyncIO  ·  Wuppertal, Germany  ·  M.Sc. CSiS  ·  tsyncio.github.io</text>
+
+  <!-- Minimal corner mark -->
+  <rect x="786" y="34" width="44" height="44" rx="8" fill="#ffffff" stroke="#18181b" stroke-width="1.5"/>
+  <text x="808" y="62" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="18" font-weight="700" fill="#18181b">ts</text>
+</svg>
