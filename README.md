@@ -1,39 +1,34 @@
-# Hi, I'm Tanvir Kabir Shaon 👋
+## Tanvir Kabir Shaon (`tsyncIO`)
 
-As an experienced **Machine Learning Engineer**, I specialize in turning **cutting-edge AI research** into real-world applications that solve complex business challenges. From **computer vision** to **natural language processing (NLP)**, and **generative AI**, my work bridges the gap between academic advancements and industry use cases.
+AI-Native Software Developer & AI Engineer building **VLM**, **VLA**, and **Vision Agentic Systems** — turning multimodal perception and reasoning models into reliable, local-first software.
 
-## 🌟 **What I Do**
-I focus on developing and deploying AI-driven solutions with a strong emphasis on scalability, efficiency, and real-world impact. Here’s an overview of my expertise:
+- **Portfolio:** [tsyncio.github.io](https://tsyncio.github.io/)
+- **Location:** Wuppertal, Germany · M.Sc. CSiS (University of Wuppertal)
+- **Contact:** [mtanvir360@gmail.com](mailto:mtanvir360@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tanvir-kabir-shaon/)
 
-- **Computer Vision**: Leveraging advanced frameworks like **TensorFlow**, **PyTorch**, and **OpenCV** to build state-of-the-art image recognition, object detection, and visual SLAM applications.
-- **Deep Learning & NLP**: Working with cutting-edge models such as **BERT**, **GPT**, and transformers to create powerful language models for a variety of applications.
-- **Generative AI**: Using **GANs** and other generative models to create realistic data and optimize problem-solving processes.
-- **MLOps**: Implementing robust machine learning pipelines and deploying AI solutions using **Docker**, **Kubernetes**, and **cloud platforms** such as **AWS**, **Google Cloud**, and **Azure**.
-- **Data Engineering**: Designing scalable data workflows with tools like **Apache Kafka**, **Apache Spark**, and **PostgreSQL** to ensure efficient data handling and actionable insights.
+### What I build
 
-## 🚀 **Technologies & Tools**
-I am highly proficient in a wide range of tools and technologies to drive AI and ML projects from research to deployment:
+**Vision Agentic Systems & VLMs**
+- [VisionOps](https://github.com/tsyncIO/VisionOps) — Local-first agentic multimodal visual analytics and reasoning platform (`Next.js → FastAPI → LangGraph → vLLM / Qwen2.5-VL`).
+- [omnisearch-agent](https://github.com/tsyncIO/omnisearch-agent) — Autonomous multi-turn visual discovery and live web intelligence agent powered by Mini-o3 & Qwen2.5-VL, targeting 16GB VRAM (RTX A4000) with Gradio.
+- [kontextloop](https://github.com/tsyncIO/kontextloop) — Offline AI-native terminal runtime (`kloop`) pairing local LLMs via Ollama with a Rich TUI for contextual German dialogue learning.
+- [EduRAG-Tutor](https://github.com/tsyncIO/EduRAG-Tutor) — Curriculum-grounded math RAG chatbot built with FastAPI, LangChain, ChromaDB, and LiteLLM.
 
-- **AI/ML Frameworks**: TensorFlow, PyTorch, Keras
-- **Cloud Platforms**: AWS, Google Cloud, Azure
-- **Containerization/Orchestration**: Docker, Kubernetes
-- **Data Engineering**: Apache Kafka, Apache Spark, PostgreSQL
-- **Generative AI**: GANs, VAEs
-- **Model Deployment**: Flask, FastAPI, TensorFlow Serving
+**Perception & Diffusion Pipelines**
+- [diffusive](https://github.com/tsyncIO/diffusive) — Self-contained `uv`-managed headless ComfyUI framework with statically vendored ComfyUI core (`0.41.0.1`) and compiler (`2.1.0`) for reproducible video manipulation pipelines.
+- [FaceMat](https://github.com/tsyncIO/FaceMat) — Implementation of *Uncertainty-Guided Face Matting for Occlusion-Aware Face Transformation* (ACM Multimedia 2025, arXiv:2508.03055).
+- [Industrial-Defect-Segmentation](https://github.com/tsyncIO/Industrial-Defect-Segmentation) — Deep learning defect detection and segmentation pipeline for manufacturing quality control automation.
 
-## 🔍 **Areas of Impact**
-I’ve contributed to various industries, delivering AI solutions that drive meaningful change in real-world applications, including:
+**AI Infrastructure & Feedback Loops**
+- [TrainGrid](https://github.com/tsyncIO/TrainGrid) — Unified compute and training bridge orchestrating ML and video diffusion workloads across Kaggle, Colab, and custom compute via a native GitHub Action with status polling.
+- [Movie_Recommender_System_RLHF](https://github.com/tsyncIO/Movie_Recommender_System_RLHF) — RLHF-based recommender system trained on the MovieLens dataset.
 
-- **Healthcare**: AI models for diagnostics, medical image analysis, and personalized treatment plans.
-- **Autonomous Systems**: Vision systems for robotics, drones, and autonomous vehicles.
-- **AI Solutions for Business**: Applying machine learning to optimize workflows, predict outcomes, and streamline operations across various sectors.
+### Stack
 
-## 🌱 **Current Focus**
-I’m constantly learning and exploring new AI techniques to stay at the forefront of technology. Currently, I’m diving deeper into **federated learning**, **reinforcement learning**, and **AI ethics** to ensure that the solutions I develop are both innovative and responsible.
+- **VLM, Agents & Perception:** PyTorch, Qwen2.5-VL, Mini-o3, vLLM, LangGraph, LangChain, LiteLLM, ComfyUI, ChromaDB, Ollama, OpenCV
+- **AI-Native Software & APIs:** Python, C++, FastAPI, Next.js, React, PostgreSQL, Gradio, Rich TUI, REST APIs, RAG, RLHF
+- **Compute & MLOps:** Docker, Kubernetes, GitHub Actions, uv, Kaggle API, Google Colab, AWS / GCP / Azure
 
-## 📫 **Get in Touch**
-I’m always open to discussing new ideas, collaborations, or innovative projects. Feel free to check out my work here on GitHub and reach out if you’d like to connect or explore potential opportunities.
+### Full Portfolio
 
-[LinkedIn](https://www.linkedin.com/in/tanvir-kabir-shaon/) | [Email](mailto:mtanvir360@gmail.com)
-
-Thanks for visiting! 🌟
+Browse the filterable project showcase at **[tsyncio.github.io](https://tsyncio.github.io/)**.
